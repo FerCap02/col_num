@@ -1,0 +1,56 @@
+body {
+  background: #f2f6fa;
+  color: #1d2733;
+}
+
+.page-shell {
+  min-height: 100vh;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(31, 42, 55, 0.06);
+}
+
+.search-box {
+  width: min(100%, 320px);
+}
+
+.empty-state {
+  border: 1px dashed #b8c2cc;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.table th {
+  color: #5b6673;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.table td {
+  white-space: nowrap;
+}
+
+/* .delete-button:hover .bi, */
+.delete-button:hover .bi {
+  color: #ffffff !important;
+}
+
+@media (max-width: 575.98px) {
+  .panel {
+    padding: 1rem;
+  }
+
+  .pagination {
+    justify-content: center !important;
+    flex-wrap: wrap;
+  }
+}
